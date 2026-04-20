@@ -1,5 +1,5 @@
 # 💫 About Me:
-Full Stack Developer | MERN SPECIALIST
+Full Stack Developer | Mern Specialist
 
 
 # 💻 Tech Stack:
